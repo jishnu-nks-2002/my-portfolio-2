@@ -38,7 +38,7 @@ export default function RootLayout({
     >
          <head>
        <script
-  src="https://acquaint-uphill-groovy.ngrok-free.dev/tracker.js"
+  src="https://acquaint-uphill-groovy.ngrok-free.dev/p/cu_1b40324dd2a771e6/"
   data-key="cu_1b40324dd2a771e6"
   defer
 />
