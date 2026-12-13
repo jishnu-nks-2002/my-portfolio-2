@@ -37,11 +37,11 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
          <head>
-        <script
-        src="http://localhost:5000/tracker.js"
-          data-key="cu_1b40324dd2a771e6"
-          defer
-        />
+       <script
+  src="https://acquaint-uphill-groovy.ngrok-free.dev/tracker.js"
+  data-key="cu_1b40324dd2a771e6"
+  defer
+/>
       </head>
       <body className="min-h-full flex flex-col">
         {/* pulsing red-dot tab icon + "come back" title when the tab is in the background */}
